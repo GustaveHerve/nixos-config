@@ -27,5 +27,6 @@
       btrfs = true;
       ntfs = true;
     };
+    initrd.luks.devices."luks-ee90a361-00a4-449c-9150-030a72d298e7".device = "/dev/disk/by-uuid/ee90a361-00a4-449c-9150-030a72d298e7";
   };
 }
