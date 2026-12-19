@@ -12,6 +12,9 @@
 
   system.stateVersion = "26.05";
 
+  # Define hostname
+  networking.hostName = "main-desktop";
+
   # Fix Nuphy FN key not working for F-keys by default
   boot.extraModprobeConfig = ''
     options hid_apple fnmode=0

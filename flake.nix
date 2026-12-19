@@ -11,31 +11,29 @@
 
   outputs = { self, nixpkgs, home-manager, ... } @ inputs:
     let
-      system = "x86_64-linux";
+      mkHost = { hostname, system }: nixpkgs.lib.nixosSystem {
+      	system = system;
 
-      mkHost = hostname: nixpkgs.lib.nixosSystem {
-      inherit system;
+        modules = [
+          ./hosts/${hostname}
 
-      modules = [
-        ./hosts/${hostname}
+	  home-manager.nixosModules.default
 
-	home-manager.nixosModules.default
+          {
+            home-manager = {
+              useGlobalPkgs = true;
+              useUserPackages = true;
+              extraSpecialArgs = { inherit inputs; };
 
-        {
-          home-manager = {
-            useGlobalPkgs = true;
-            useUserPackages = true;
-            extraSpecialArgs = { inherit inputs; };
-
-            users.gustave = import ./home/home.nix;
-          };
-        }
-      ];
+              users.gustave = import ./home/home.nix;
+            };
+          }
+        ];
     };
     in {
       nixosConfigurations = {
-        main-desktop = mkHost "main-desktop";
-        legion-laptop = mkHost "legion-laptop";
+        main-desktop = mkHost { hostname = "main-desktop"; system = "x86_64-linux"; };
+        legion-laptop = mkHost { hostname = "legion-laptop"; system = "x86_64-linux"; };
       };
   };
 }
