@@ -10,8 +10,5 @@
   users.users."gustave" = {
     isNormalUser = true;
     extraGroups = [ "networkmanager" "wheel" ];
-    packages = with pkgs; [ 
-      spotify
-    ];
   };
 }

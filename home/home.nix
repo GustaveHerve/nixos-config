@@ -10,4 +10,21 @@
   # the Home Manager release notes for a list of state version
   # changes in each release.
   home.stateVersion = "26.11";
+
+  imports = [
+    ./programs/neovim.nix
+    ./programs/hyprland.nix
+    ./programs/kitty.nix
+  ];
+
+  home.username = "gustave";
+  home.homeDirectory = "/home/gustave";
+
+  home.packages = with pkgs; [
+    gnumake
+    gcc
+    spotify
+  ];
+
+  programs.home-manager.enable = true;
 }
