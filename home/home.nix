@@ -15,6 +15,7 @@
     ./programs/neovim.nix
     ./programs/hyprland.nix
     ./programs/kitty.nix
+    ./programs/git.nix
   ];
 
   home.username = "gustave";
