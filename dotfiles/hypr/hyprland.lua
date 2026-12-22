@@ -17,17 +17,11 @@
 
 
 ------------------
----- MONITORS ----
+------ HOST ------
 ------------------
 
--- See https://wiki.hypr.land/configuring/core/monitors/
-hl.monitor({
-    output   = "",
-    mode     = "3840x2160@240.00Hz",
-    position = "auto",
-    scale    = "1.33",
-})
-
+-- This file handles host specific stuff
+require("host")
 
 ---------------------
 ---- MY PROGRAMS ----

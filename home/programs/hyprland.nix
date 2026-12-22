@@ -1,8 +1,11 @@
-{ ... }:
+{ hostname, ... }:
 
 {
-  xdg.configFile."hypr" = {
-    source = ../../dotfiles/hypr;
-    recursive = true;
+  xdg.configFile."hypr/hyprland.lua" = {
+    source = ../../dotfiles/hypr/hyprland.lua;
+  };
+
+  xdg.configFile."hypr/host.lua" = {
+    source = ../../dotfiles/hypr/hosts/${hostname}.lua;
   };
 }
