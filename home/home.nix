@@ -25,6 +25,7 @@
     gnumake
     gcc
     spotify
+    ashell
   ];
 
   programs.home-manager.enable = true;

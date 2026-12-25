@@ -16,13 +16,6 @@
 -- require("myColors")
 
 
-------------------
------- HOST ------
-------------------
-
--- This file handles host specific stuff
-require("host")
-
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
@@ -44,7 +37,7 @@ local menu        = "hyprlauncher"
 --
 hl.on("hyprland.start", function () 
   hl.exec_cmd(terminal)
-  hl.exec_cmd("waybar")
+  hl.exec_cmd("ashell")
   hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
 
@@ -86,7 +79,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.config({
     general = {
         gaps_in  = 5,
-        gaps_out = 20,
+        gaps_out = 5,
 
         border_size = 2,
 
@@ -240,7 +233,7 @@ hl.config({
         sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
         touchpad = {
-            natural_scroll = false,
+            natural_scroll = true,
         },
     },
 })
@@ -382,5 +375,13 @@ hl.window_rule({
 })
 
 
--- Disable mouse acceleration
+-- Disable mouse acceleration by default
 hl.config({ ["input.accel_profile"] = "flat"})
+
+------------------
+------ HOST ------
+------------------
+
+-- This file handles host specific stuff, at the end to allow it to override stuff here
+require("host")
+

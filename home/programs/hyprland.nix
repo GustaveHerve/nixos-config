@@ -8,4 +8,7 @@
   xdg.configFile."hypr/host.lua" = {
     source = ../../dotfiles/hypr/hosts/${hostname}.lua;
   };
+
+  # Status bar
+  programs.ashell.enable = true;
 }
