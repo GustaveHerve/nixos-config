@@ -3,12 +3,8 @@
 {
   environment.systemPackages = with pkgs; [
     git
-    neovim
-    zsh
+    vim
     firefox
-    kitty
-    lf
     nix-search-cli
-    qwerty-fr
   ];
 }

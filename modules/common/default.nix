@@ -4,5 +4,6 @@
     ./networking.nix
     ./users.nix
     ./packages.nix
+    ./shell.nix
   ];
 }

@@ -10,7 +10,7 @@
 
   # Packages needed
   environment.systemPackages = with pkgs; [
-    hyprlauncher
+    rofi
     hyprpaper
     hyprpolkitagent
     xdg-desktop-portal-hyprland

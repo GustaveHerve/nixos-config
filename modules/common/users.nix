@@ -10,5 +10,6 @@
   users.users."gustave" = {
     isNormalUser = true;
     extraGroups = [ "networkmanager" "wheel" ];
+    shell = pkgs.fish;
   };
 }

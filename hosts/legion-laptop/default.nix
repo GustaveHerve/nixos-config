@@ -14,4 +14,7 @@
 
   # Define hostname
   networking.hostName = "legion-laptop";
+
+  # Enable UPower service for power management
+  services.upower.enable = true;
 }

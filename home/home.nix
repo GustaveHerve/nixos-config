@@ -16,6 +16,7 @@
     ./programs/hyprland.nix
     ./programs/kitty.nix
     ./programs/git.nix
+    ./programs/fish.nix
   ];
 
   home.username = "gustave";
@@ -26,6 +27,8 @@
     gcc
     spotify
     ashell
+    nerd-fonts.jetbrains-mono
+    qwerty-fr
   ];
 
   programs.home-manager.enable = true;
