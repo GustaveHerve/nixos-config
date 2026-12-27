@@ -17,4 +17,19 @@
 
   # Enable UPower service for power management
   services.upower.enable = true;
+
+  # Nvidia PRIME and power management
+  hardware.nvidia.powerManagement = { 
+      enable = true;
+      finegrained = true;
+  };
+
+  hardware.nvidia.prime = {
+    offload = {
+      enable = true;
+      enableOffloadCmd = true;
+    };
+    nvidiaBusId = "PCI:1@0:0:0";
+    amdgpuBusId = "PCI:52@0:0:0";
+  };
 }
