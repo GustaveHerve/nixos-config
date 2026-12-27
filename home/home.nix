@@ -22,14 +22,16 @@
   home.username = "gustave";
   home.homeDirectory = "/home/gustave";
 
+  # Put user here packages that don't need any configuration
   home.packages = with pkgs; [
     gnumake
     gcc
     spotify
-    ashell
     nerd-fonts.jetbrains-mono
     qwerty-fr
   ];
+
+  programs.discord.enable = true;
 
   programs.home-manager.enable = true;
 }
