@@ -10,11 +10,12 @@
 
   # Packages needed
   environment.systemPackages = with pkgs; [
-    rofi
     hyprpaper
     hyprpolkitagent
+    hyprscreenshot
     xdg-desktop-portal-hyprland
     wl-clipboard
     mako
+    rofi
   ];
 }

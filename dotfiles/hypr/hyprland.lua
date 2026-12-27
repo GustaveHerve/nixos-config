@@ -318,6 +318,8 @@ hl.bind(mainMod .. " + End", 	hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SIN
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = toggle, mode = "maximized" }))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = toggle, mode = "fullscreen" }))
 
+-- Screenshot
+hl.bind("Print", hl.dsp.exec_cmd('hyprscreenshot'))
 
 --------------------------------
 ---- WINDOWS AND WORKSPACES ----

@@ -1,4 +1,4 @@
-{ hostname, ... }:
+{ pkgs, hostname, ... }:
 
 {
   xdg.configFile."hypr/hyprland.lua" = {
@@ -10,5 +10,40 @@
   };
 
   # Status bar
-  programs.ashell.enable = true;
+  programs.ashell = {
+    enable = true;
+    settings = {
+      modules = {
+        left = [
+          "Workspaces" 
+        ];
+        center = [
+          "Window Title"
+        ];
+        right = [
+          "SystemInfo"
+          "MediaPlayer"
+          [
+            "Tray"
+            "Clock"
+            "Tempo"
+            "Privacy"
+            "Settings"
+          ]
+        ];
+      };
+    };
+  };
+
+  # Hyprland cursor
+  home.pointerCursor = {
+    enable = true;
+    name = "Bibata-Modern-Classic";
+    package = pkgs.bibata-cursors;
+    size = 24;
+
+    gtk.enable = true;
+    x11.enable = true;
+    hyprcursor.enable = true;
+  };
 }
