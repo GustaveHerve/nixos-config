@@ -12,4 +12,13 @@
     extraGroups = [ "networkmanager" "wheel" ];
     shell = pkgs.fish;
   };
+
+  services.displayManager.ly = {
+    enable = true;
+    settings = {
+      type_username = true;
+      vi_mode = true;
+      animation = "colormix";
+    };
+  };
 }
