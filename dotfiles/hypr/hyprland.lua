@@ -24,7 +24,7 @@
 local terminal    = "kitty"
 local fileManager = "dolphin"
 local menu        = "rofi -show run"
-
+local lockScreen = "hyprlock"
 
 -------------------
 ---- AUTOSTART ----
@@ -320,6 +320,9 @@ hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = toggle, m
 
 -- Screenshot
 hl.bind("Print", hl.dsp.exec_cmd('hyprscreenshot'))
+
+-- Lock screen
+hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(lockScreen))
 
 --------------------------------
 ---- WINDOWS AND WORKSPACES ----

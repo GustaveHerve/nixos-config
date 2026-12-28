@@ -16,6 +16,8 @@
     xdg-desktop-portal-hyprland
     wl-clipboard
     mako
-    rofi
   ];
+
+  # Enable PAM for lock screen
+  security.pam.services.hyprlock = {};
 }
