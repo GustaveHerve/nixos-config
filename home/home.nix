@@ -17,6 +17,8 @@
     ./programs/kitty.nix
     ./programs/git.nix
     ./programs/fish.nix
+    ./programs/yazi.nix
+    ./programs/mpv.nix
   ];
 
   home.username = "gustave";
