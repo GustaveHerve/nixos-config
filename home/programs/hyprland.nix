@@ -14,23 +14,26 @@
     enable = true;
     settings = {
       modules = {
+        center = [
+          "Clock"
+          "Tempo"
+        ];
         left = [
           "Workspaces" 
-        ];
-        center = [
-          "Window Title"
         ];
         right = [
           "SystemInfo"
           "MediaPlayer"
           [
             "Tray"
-            "Clock"
-            "Tempo"
             "Privacy"
             "Settings"
           ]
         ];
+      };
+
+      window_title = {
+        mode = "Title";
       };
     };
   };
