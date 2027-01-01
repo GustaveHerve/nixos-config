@@ -1,3 +1,5 @@
+{ pkgs, ... }:
+
 {
   # Enable flakes
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -22,4 +24,11 @@
     LC_TELEPHONE = "fr_FR.UTF-8";
     LC_TIME = "fr_FR.UTF-8";
   };
+
+  # Ensure man pages are available
+  environment.systemPackages = with pkgs; [
+    man-pages
+    man-pages-posix
+  ];
+  documentation.dev.enable = true;
 }

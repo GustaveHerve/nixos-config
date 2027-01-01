@@ -24,13 +24,16 @@
   home.username = "gustave";
   home.homeDirectory = "/home/gustave";
 
-  # Put user here packages that don't need any configuration
+  # Put user here packages that don't need any specific configuration
   home.packages = with pkgs; [
     gnumake
     gcc
     spotify
     nerd-fonts.jetbrains-mono
     qwerty-fr
+    proton-vpn
+    python3
+    clang-tools
   ];
 
   programs.discord.enable = true;
