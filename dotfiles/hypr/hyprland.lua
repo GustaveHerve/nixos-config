@@ -383,7 +383,7 @@ hl.window_rule({
 -- Disable mouse acceleration by default
 hl.config({ ["input.accel_profile"] = "flat"})
 -- Disable cursor warps when moving between tiles using keyboard
-hl.config({ cursor = { no_warps = true, }, })
+-- hl.config({ cursor = { no_warps = true, }, })
 
 ------------------
 ------ HOST ------
